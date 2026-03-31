@@ -1,0 +1,12 @@
+python-telegram-bot==20.7
+Pillow==10.1.0
+easyocr==1.7.1
+torch==2.2.2
+torchvision==0.17.2
+opencv-python-headless==4.9.0.80
+openai==1.30.5
+google-auth==2.29.0
+google-auth-httplib2==0.2.0
+google-auth-oauthlib==1.2.0
+google-api-python-client==2.125.0
+httplib2==0.22.0

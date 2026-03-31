@@ -1,0 +1,15 @@
+# 1. Buat virtual environment
+python -m venv venv
+
+# 2. Aktifkan venv (pilih sesuai OS)
+# Mac/Linux: source venv/bin/activate
+
+# 3. Install dependensi
+pip install -r requirements.txt
+
+# 4. Set token bot (misal export BOT_TOKEN="xxx")
+export BOT_TOKEN="8701661876:AAEM0mkfwbY17t-HSoUg9FpAB9vkOWt8FF4"
+export DEEPSEEK_API_KEY="sk-7d7779379a7c48b0b2bbe62a98bb0372"
+
+# 5. Jalankan bot
+python bot.py
